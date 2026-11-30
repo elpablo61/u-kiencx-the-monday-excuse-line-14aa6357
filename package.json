@@ -1,0 +1,1 @@
+{"description":"The Monday excuse line: an AI agent explains why it cannot work on a Monday.","license":"MIT","name":"monday-excuse-line","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
